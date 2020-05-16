@@ -8,7 +8,7 @@ Planned features:
   * Google search (It's super easy! I can do this one.-Mewtastic)
   * Youtube
 * Redo !help page (Use the Embeds functionality that discord.py comes with)
-* Fix hardcoded ID terribleness
+* Fix hardcoded ID terribleness  (fixed)
 * More dynamic roles
 * Make points calculation not just message-based, add in message uniqueness?
 * Roll the dice command. Default is a d6, but you can select a d4,6,8,10,16,20,32. All with ascii art?
