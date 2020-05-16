@@ -1,13 +1,14 @@
 Welcome to the discord-chatbot wiki!
 Planned features:
 * Image as response to !level (already started on branch `image_maker`)
+* Add exp and exp needed for next level in !level
 * More integrations, i.e.
   * Arch wiki (mewtastic is working on)
-  * Stackoverflow
-  * Google search (maybe, api might be tricky)
+  * Stackoverflow 
+  * Google search (It's super easy! I can do this one.-Mewtastic)
   * Youtube
-* Music play in voice call?
-* Redo !help page
+* Redo !help page (Use the Embeds functionality that discord.py comes with)
 * Fix hardcoded ID terribleness
 * More dynamic roles
 * Make points calculation not just message-based, add in message uniqueness?
+* Roll the dice command. Default is a d6, but you can select a d4,6,8,10,16,20,32. All with ascii art?
