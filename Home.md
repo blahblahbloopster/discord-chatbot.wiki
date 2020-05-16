@@ -1,7 +1,7 @@
 Welcome to the discord-chatbot wiki!
 Planned features:
-* Image as response to !level (already started on branch `image_maker`)
-* Add exp and exp needed for next level in !level
+* Image as response to !level (done!)
+* Add exp and exp needed for next level in !level (done!)
 * More integrations, i.e.
   * Arch wiki (mewtastic is working on)
   * Stackoverflow 
