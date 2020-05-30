@@ -3,8 +3,8 @@ Planned features:
 * Image as response to !level (done!)
 * Add exp and exp needed for next level in !level (done!)
 * More integrations, i.e.
-  * Arch wiki (mewtastic is working on)
-  * Stackoverflow 
+  * Arch wiki (Done: More planned features to come. (Low priority))
+  * Stackoverflow
   * Google search (It's super easy! I can do this one.-Mewtastic)
   * Youtube
 * Redo !help page (Use the Embeds functionality that discord.py comes with)
