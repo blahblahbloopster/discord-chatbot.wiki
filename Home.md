@@ -5,7 +5,7 @@ Planned features:
 * More integrations, i.e.
   * Arch wiki (Done: More planned features to come. (Low priority))
   * Stackoverflow
-  * Google search (It's super easy! I can do this one.-Mewtastic)
+  * DuckDuckGo Search (finished: TODO: Move to embeds)
   * Youtube
 * Redo !help page (Use the Embeds functionality that discord.py comes with)
 * Fix hardcoded ID terribleness  (fixed)
